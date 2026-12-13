@@ -3,6 +3,10 @@ set -euo pipefail
 
 cd "$(dirname "$0")/.."
 
+if [ -f requirements.txt ]; then
+    python3 -m pip install -q -r requirements.txt
+fi
+
 PORT=18765
 export PORT
 
